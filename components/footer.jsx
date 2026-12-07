@@ -47,28 +47,51 @@ export default function Footer() {
       </div>
       <div className="flex items-center gap-6 pb-6">
         <a
-          href="#"
+          href="https://www.facebook.com/mqrecepciones"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Facebook"
           className="hover:-translate-y-0.5 text-gray-200 transition-all duration-300"
         >
-          <DribbbleIcon />
+          <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z" />
+          </svg>
         </a>
+
         <a
-          href="#"
+          href="https://www.instagram.com/mqrecepciones"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
           className="hover:-translate-y-0.5 text-gray-200 transition-all duration-300"
         >
-          <LinkedinIcon />
+          <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+          </svg>
         </a>
+
         <a
-          href="#"
+          href="https://www.tiktok.com/@mqrecepciones"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="TikTok"
           className="hover:-translate-y-0.5 text-gray-200 transition-all duration-300"
         >
-          <TwitterIcon />
+          <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" />
+          </svg>
         </a>
+
         <a
-          href="#"
+          href="https://www.youtube.com/@mqrecepciones"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="YouTube"
           className="hover:-translate-y-0.5 text-gray-200 transition-all duration-300"
         >
-          <GithubIcon />
+          <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+          </svg>
         </a>
       </div>
       <hr className="w-full border-white/20 mt-6" />

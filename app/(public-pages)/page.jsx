@@ -9,6 +9,7 @@ import Testimonials from "@/sections/testimonials";
 import TrustedCompanies from "@/sections/trusted-companies";
 import WorkflowSteps from "@/sections/workflow-steps";
 import GallerySection from "@/sections/gallery-section";
+import LocationMapSection from "@/sections/location-map";
 
 export default function Page() {
   return (
@@ -22,6 +23,7 @@ export default function Page() {
       <FaqSection />
       <PricingPlans />
       <CallToAction />
+      <LocationMapSection />
     </main>
   );
 }

@@ -26,13 +26,9 @@ export default function FaqSection() {
     {
       question: "¿Cuál es la capacidad máxima de los salones?",
       answer:
-        "ontamos con diferentes espacios y salones diseñados para albergar desde reuniones íntimas hasta grandes eventos corporativos o celebraciones con una capacidad amplia de invitados.",
+        "ontamos con un amplio salon diseñado para albergar desde reuniones íntimas hasta grandes eventos corporativos o celebraciones con una capacidad amplia de invitados.",
     },
-    {
-      question: "¿Ofrecen facilidades de pago o un cronograma de cuotas?",
-      answer:
-        "Sí. Trabajamos con un monto inicial o seña para reservar la fecha elegida, y el saldo restante se puede fraccionar en cómodas cuotas programadas hasta antes de la fecha del evento.",
-    },
+
     {
       question:
         "¿Puedo agendar una visita guiada para conocer los salones en persona?",

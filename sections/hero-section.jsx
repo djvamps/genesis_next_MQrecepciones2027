@@ -12,13 +12,14 @@ export default function HeroSection() {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <div className="absolute rounded-full top-80 left-2/5 -translate-x-1/2 size-130 bg-[#D10A8A] blur-[100px]" />
-        <div className="absolute rounded-full top-80 right-0 -translate-x-1/2 size-130 bg-[#2E08CF] blur-[100px]" />
-        <div className="absolute rounded-full top-0 left-1/2 -translate-x-1/2 size-130 bg-[#EFB810] blur-[100px]" />
+        <div className="absolute rounded-full top-80 left-2/5 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#D10A8A] blur-[100px]" />
+        <div className="absolute rounded-full top-80 right-0 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#2E08CF] blur-[100px]" />
+        <div className="absolute rounded-full top-0 left-1/2 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#EFB810] blur-[100px]" />
       </motion.div>
-      <motion.section className="flex flex-col items-center">
+
+      <motion.section className="flex flex-col items-center w-full overflow-x-clip px-2 sm:px-0">
         <motion.div
-          className="flex items-center gap-3 mt-32"
+          className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 mt-12 sm:mt-24 md:mt-32 text-center"
           initial={{ y: -20, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -30,13 +31,19 @@ export default function HeroSection() {
             mass: 1,
           }}
         >
-          <p>Celebra sin preocupaciones</p>
-          <button className="btn glass py-1 px-3 text-xs">
+          <p className="text-xs sm:text-sm text-gray-100">
+            Celebra sin preocupaciones
+          </p>
+          <button
+            type="button"
+            className="btn glass py-1 px-3 text-xs whitespace-nowrap"
+          >
             Agenda 2026 - 2027
           </button>
         </motion.div>
+
         <motion.h1
-          className="text-center text-4xl/13 md:text-6xl/19 mt-4 font-semibold tracking-tight max-w-3xl"
+          className="text-center text-3xl leading-tight sm:text-5xl sm:leading-tight md:text-6xl/19 mt-4 font-semibold tracking-tight max-w-3xl"
           initial={{ y: 50, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -44,8 +51,9 @@ export default function HeroSection() {
         >
           Creamos momentos inolvidables para tu gran día.
         </motion.h1>
+
         <motion.p
-          className="text-center text-gray-100 text-base/7 max-w-md mt-6"
+          className="text-center text-gray-100 text-sm leading-relaxed sm:text-base/7 max-w-md mt-4 sm:mt-6"
           initial={{ y: 50, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -63,7 +71,7 @@ export default function HeroSection() {
         </motion.p>
 
         <motion.div
-          className="flex flex-col md:flex-row max-md:w-full items-center gap-4 md:gap-3 mt-6"
+          className="flex flex-col md:flex-row w-full md:w-auto items-center justify-center gap-3 md:gap-4 mt-5 md:mt-6"
           initial={{ y: 50, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -71,15 +79,15 @@ export default function HeroSection() {
         >
           <Link
             href="/reservar"
-            className="btn max-md:w-full glass py-3 text-center"
+            className="btn w-full md:w-auto glass px-6 py-3 text-center whitespace-nowrap"
           >
             Cotiza tu Evento
           </Link>
           <a
             href="tel:+51992870423"
-            className="btn max-md:w-full glass flex items-center justify-center gap-2 py-3"
+            className="btn w-full md:w-auto glass flex items-center justify-center gap-2 px-6 py-3 whitespace-nowrap"
           >
-            <PhoneIcon className="size-4.5" />
+            <PhoneIcon className="size-4.5 shrink-0" />
             Llámanos
           </a>
         </motion.div>
