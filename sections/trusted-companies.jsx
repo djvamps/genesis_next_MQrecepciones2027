@@ -2,36 +2,40 @@ import { motion } from "framer-motion";
 
 export default function TrustedCompanies() {
   const logos = [
-    "/assets/company-logo-1.svg",
-    "/assets/company-logo-2.svg",
-    "/assets/company-logo-3.svg",
-    "/assets/company-logo-4.svg",
-    "/assets/company-logo-5.svg",
+    { src: "/assets/categories/mq_recep1.png", alt: "Bodas y Matrimonios" },
+    { src: "/assets/categories/mq_recep3.png", alt: "Quinceañeros" },
+    { src: "/assets/categories/mq_recep2.png", alt: "Eventos Corporativos" },
+    { src: "/assets/categories/mq_recep4.png", alt: "Fiestas de Graduación" },
+    {
+      src: "/assets/categories/mq_recep5.png",
+      alt: "Aniversarios y Reuniones",
+    },
   ];
 
   return (
     <motion.section
-      className="mt-14"
-      initial={{ y: 150, opacity: 0 }}
+      className="mt-12 sm:mt-16 md:mt-20 px-4 w-full"
+      initial={{ y: 50, opacity: 0 }}
       whileInView={{ y: 0, opacity: 1 }}
       viewport={{ once: true }}
       transition={{ type: "spring", stiffness: 200, damping: 70, mass: 1 }}
     >
-      <p className="py-6 mt-14 text-center">
+      <p className="text-center text-sm sm:text-base md:text-lg font-medium text-gray-200/90 tracking-wide mb-8 sm:mb-10">
         Nuestra experiencia en cada celebración
       </p>
 
-      <div
-        className="flex flex-wrap justify-between max-sm:justify-center gap-10 max-w-4xl w-full mx-auto py-4"
-        id="logo-container"
-      >
+      <div className="flex flex-wrap justify-center md:justify-between items-center gap-6 sm:gap-10 md:gap-12 max-w-6xl mx-auto w-full px-4">
         {logos.map((logo, index) => (
-          <img
+          <div
             key={index}
-            src={logo}
-            alt="logo"
-            className="h-7 w-auto max-w-xs"
-          />
+            className="flex flex-col items-center justify-center transition-all duration-300 hover:scale-105 hover:opacity-100 opacity-85"
+          >
+            <img
+              src={logo.src}
+              alt={logo.alt}
+              className="h-16 sm:h-20 md:h-24 w-auto object-contain max-w-[140px] sm:max-w-[170px] md:max-w-[200px]"
+            />
+          </div>
         ))}
       </div>
     </motion.section>
