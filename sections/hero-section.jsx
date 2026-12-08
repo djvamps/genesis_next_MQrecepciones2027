@@ -5,6 +5,7 @@ import Link from "next/link";
 export default function HeroSection() {
   return (
     <>
+      {/* Fondo unificado: halos de luz + foto desvanecida sin cortes */}
       <motion.div
         className="fixed inset-0 overflow-hidden -z-20 pointer-events-none"
         initial={{ opacity: 0.4 }}
@@ -12,14 +13,24 @@ export default function HeroSection() {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <div className="absolute rounded-full top-80 left-2/5 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#D10A8A] blur-[100px]" />
-        <div className="absolute rounded-full top-80 right-0 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#2E08CF] blur-[100px]" />
-        <div className="absolute rounded-full top-0 left-1/2 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#EFB810] blur-[100px]" />
+        {/* Capa fotográfica con desvanecimiento suave hacia abajo y los bordes */}
+        <div className="absolute inset-x-0 top-0 h-[85vh] [mask-image:radial-gradient(ellipse_80%_75%_at_50%_35%,#000_35%,transparent_100%)]">
+          <img
+            src="/assets/mq_recepciones.jpeg"
+            alt="Celebración y baile en MQ Recepciones"
+            className="h-full w-full object-cover object-center opacity-25 mix-blend-luminosity"
+          />
+        </div>
+
+        {/* Halos de luz originales fusionados encima */}
+        <div className="absolute rounded-full top-80 left-2/5 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#D10A8A]/75 blur-[110px]" />
+        <div className="absolute rounded-full top-80 right-0 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#2E08CF]/75 blur-[110px]" />
+        <div className="absolute rounded-full top-0 left-1/2 -translate-x-1/2 size-72 sm:size-104 md:size-130 bg-[#EFB810]/70 blur-[110px]" />
       </motion.div>
 
-      <motion.section className="flex flex-col items-center w-full overflow-x-clip px-2 sm:px-0">
+      <motion.section className="flex flex-col items-center w-full overflow-x-clip px-2 sm:px-0 pt-24 sm:pt-32 md:pt-36 pb-16">
         <motion.div
-          className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 mt-12 sm:mt-24 md:mt-32 text-center"
+          className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 text-center"
           initial={{ y: -20, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -71,7 +82,7 @@ export default function HeroSection() {
         </motion.p>
 
         <motion.div
-          className="flex flex-col md:flex-row w-full md:w-auto items-center justify-center gap-3 md:gap-4 mt-5 md:mt-6"
+          className="flex flex-col md:flex-row w-full md:w-auto items-center justify-center gap-3 md:gap-4 mt-6"
           initial={{ y: 50, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true }}
