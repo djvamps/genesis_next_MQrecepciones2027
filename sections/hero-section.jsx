@@ -95,7 +95,7 @@ export default function HeroSection() {
             Cotiza tu Evento
           </Link>
           <a
-            href="tel:+51992870423"
+            href="tel:+51949619086"
             className="btn w-full md:w-auto glass flex items-center justify-center gap-2 px-6 py-3 whitespace-nowrap"
           >
             <PhoneIcon className="size-4.5 shrink-0" />

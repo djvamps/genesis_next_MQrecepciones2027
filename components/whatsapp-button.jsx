@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 // Código de país + número, sin "+", espacios ni guiones. Ej: 51987654321
-const WHATSAPP_NUMBER = "51992870423";
+const WHATSAPP_NUMBER = "51949619086";
 const MESSAGE = "Hola, quisiera cotizar un evento en MQ Recepciones.";
 
 export default function WhatsappButton() {
