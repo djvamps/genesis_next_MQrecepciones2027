@@ -24,7 +24,7 @@ export default function Footer() {
       viewport={{ once: true }}
       transition={{ duration: 0.5 }}
     >
-      <a href="https://prebuiltui.com?utm_source=genesis">
+      <a href="/">
         <Image
           src="/assets/logo.svg"
           alt="logo"
