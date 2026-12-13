@@ -12,8 +12,8 @@ import { motion } from "framer-motion";
 export default function Footer() {
   const links = [
     { name: "Home", href: "#terms-of-service" },
-    { name: "Paquetes", href: "#privacy-policy" },
-    { name: "Galeria", href: "#security" },
+    { name: "Paquetes", href: "#paquetes" },
+    { name: "Galeria", href: "#galeria" },
     { name: "Contacto", href: "#sitemap" },
   ];
   return (

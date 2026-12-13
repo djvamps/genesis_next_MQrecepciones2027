@@ -16,7 +16,7 @@ export default function Navbar() {
   const links = [
     { name: "Home", href: "/" },
     { name: "Paquetes", href: "#paquetes" },
-    { name: "Salones", href: "#use-cases" },
+
     { name: "Galeria", href: "#galeria" },
     { name: "Contacto", href: "#docs" },
   ];
