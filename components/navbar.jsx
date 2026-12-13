@@ -16,9 +16,9 @@ export default function Navbar() {
   const links = [
     { name: "Home", href: "/" },
     { name: "Paquetes", href: "#paquetes" },
-
     { name: "Galeria", href: "#galeria" },
-    { name: "Contacto", href: "#docs" },
+    { name: "Faq", href: "#faq" },
+    { name: "Ubicanos", href: "#ubicacion" },
   ];
 
   useEffect(() => {

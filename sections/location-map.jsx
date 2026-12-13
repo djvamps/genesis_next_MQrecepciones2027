@@ -14,7 +14,7 @@ const LOCATION_DATA = {
   whatsappHref:
     "https://wa.me/51949619086?text=Hola%20MQ%20Recepciones%2C%20quiero%20consultar%20ubicaci%C3%B3n%20y%20disponibilidad",
   googleMapsUrl:
-    "https://www.google.com/maps/place/MQ+Recepciones/@-13.424888,-76.157152,17z",
+    "https://www.google.com/maps?cid=17248864318134490612&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF",
   // Reemplaza este src por el enlace "Insertar un mapa" (embed) exacto del local en Google Maps
   embedSrc:
     "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3880.797014929619!2d-76.157152!3d-13.424888!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x911017005df269b3%3A0xef6046b57d5115f4!2sMQ%20Recepciones!5e0!3m2!1ses!2spe!4v1795825898053!5m2!1ses!2spe",

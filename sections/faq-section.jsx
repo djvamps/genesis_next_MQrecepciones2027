@@ -38,7 +38,7 @@ export default function FaqSection() {
   ];
 
   return (
-    <section className="mt-32">
+    <section id="faq" className="mt-32">
       <SectionTitle
         title="Preguntas Frecuentes"
         description="¿Tienes dudas sobre la organización de tu evento? Encuentra aquí las respuestas que necesitas."
