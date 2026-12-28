@@ -16,8 +16,10 @@ export default function HeroSection() {
         {/* Capa fotográfica con desvanecimiento suave hacia abajo y los bordes */}
         <div className="absolute inset-x-0 top-0 h-[85vh] [mask-image:radial-gradient(ellipse_80%_75%_at_50%_35%,#000_35%,transparent_100%)]">
           <img
-            src="/assets/mq_recepciones.jpeg"
+            src="/assets/mq_recepciones.webp"
             alt="Celebración y baile en MQ Recepciones"
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full object-cover object-center opacity-25 mix-blend-luminosity"
           />
         </div>
