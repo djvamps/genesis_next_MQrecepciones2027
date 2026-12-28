@@ -8,7 +8,7 @@ const steps = [
     title: "Cuéntanos tu visión",
     description:
       "Comparte con nosotros la fecha estimada, el tipo de celebración (boda, quince años, evento corporativo) y cuántos invitados deseas recibir.",
-    link: "https://prebuiltui.com/tailwind-templates",
+    link: "/reservar",
     image: "/assets/workflow1.png",
   },
   {
@@ -16,7 +16,7 @@ const steps = [
     title: "Personaliza cada detalle",
     description:
       "Elige el estilo de decoración, los menús de catering, la iluminación y los servicios adicionales que harán que tu evento sea único.",
-    link: "https://prebuiltui.com/tailwind-templates",
+    link: "/reservar",
     image: "/assets/workflow2.png",
   },
   {
@@ -24,7 +24,7 @@ const steps = [
     title: "Celebra sin preocupaciones",
     description:
       "Relájate y disfruta de tu gran día mientras nuestro equipo coordina cada protocolo, tiempo y detalle en tiempo real.",
-    link: "https://prebuiltui.com/tailwind-templates",
+    link: "/reservar",
     image: "/assets/workflow3.png",
   },
 ];
@@ -82,9 +82,7 @@ export default function WorkflowSteps() {
               className="flex-1 flex flex-col gap-6 md:px-6 max-w-md"
             >
               <h3 className="text-2xl font-medium text-white">{step.title}</h3>
-              <p className="text-gray-100 text-sm/6 line-clamp-3 pb-2">
-                {step.description}
-              </p>
+              <p className="text-gray-100 text-sm/6 pb-2">{step.description}</p>
               <a href={step.link} className="flex items-center gap-2">
                 Reservar Fecha
                 <ExternalLinkIcon className="size-4" />

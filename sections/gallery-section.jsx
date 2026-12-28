@@ -200,7 +200,7 @@ export default function GallerySection() {
                 className="w-full max-h-[75vh] object-contain bg-black"
               />
 
-              <div className="p-5 flex items-center justify-between border-t border-white/10">
+              <div className="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-white/10">
                 <div>
                   <span className="text-xs font-medium text-orange-400">
                     {selectedImage.category}
@@ -210,9 +210,9 @@ export default function GallerySection() {
                   </h4>
                 </div>
                 <a
-                  href="#docs"
+                  href="/reservar"
                   onClick={() => setSelectedImage(null)}
-                  className="px-4 py-2 rounded-full text-xs font-semibold bg-white text-black hover:bg-zinc-200 transition-colors"
+                  className="w-full sm:w-auto shrink-0 text-center px-4 py-2.5 sm:py-2 rounded-full text-xs font-semibold whitespace-nowrap bg-white text-black hover:bg-zinc-200 transition-colors"
                 >
                   Cotizar este estilo
                 </a>
